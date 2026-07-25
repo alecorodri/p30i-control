@@ -1,0 +1,78 @@
+name: P30iControl
+options:
+  bundleIdPrefix: com.aleco.p30icontrol
+  deploymentTarget:
+    macOS: "14.0"
+packages:
+  P30iShared:
+    path: Packages/P30iShared
+targets:
+  P30iControl:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources/P30iControl
+    dependencies:
+      - package: P30iShared
+      - sdk: IOBluetooth.framework
+      - target: P30iControlWidgetExtension
+        embed: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.aleco.p30icontrol
+        MARKETING_VERSION: "0.1"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_LSUIElement: YES
+        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: "P30iControl necesita Bluetooth para conectarse a tus audífonos Soundcore P30i."
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_APP_SANDBOX: NO
+        ENABLE_HARDENED_RUNTIME: YES
+        SWIFT_VERSION: "5.0"
+    entitlements:
+      path: Sources/P30iControl/P30iControl.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.aleco.p30icontrol
+
+  P30iControlWidgetExtension:
+    type: app-extension
+    platform: macOS
+    sources:
+      - path: Sources/P30iControlWidget
+    dependencies:
+      - package: P30iShared
+      - sdk: WidgetKit.framework
+      - sdk: SwiftUI.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.aleco.p30icontrol.widget
+        MARKETING_VERSION: "0.1"
+        CURRENT_PROJECT_VERSION: "1"
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_APP_SANDBOX: NO
+        ENABLE_HARDENED_RUNTIME: YES
+        SWIFT_VERSION: "5.0"
+    info:
+      path: Sources/P30iControlWidget/Info.plist
+      properties:
+        CFBundleDisplayName: P30i Widget
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: Sources/P30iControlWidget/P30iControlWidget.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.aleco.p30icontrol
+
+schemes:
+  P30iControl:
+    build:
+      targets:
+        P30iControl: all
+    run:
+      config: Debug
+    archive:
+      config: Release

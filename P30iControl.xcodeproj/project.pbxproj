@@ -1,0 +1,525 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03CF7C5E9CFC69CD7D8A6F82 /* P30iShared in Frameworks */ = {isa = PBXBuildFile; productRef = 227FEAE59218AD2FCA011057 /* P30iShared */; };
+		21C01E8E7CC93D0B0645B1C2 /* BluetoothManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 322B17E975A42FC765E7C069 /* BluetoothManager.swift */; };
+		34123B9B1EB1B1201D0BD576 /* P30iShared in Frameworks */ = {isa = PBXBuildFile; productRef = 5FBF0ECD659A4FA56A27362F /* P30iShared */; };
+		5CB15AFB541FF9A9F1F308E4 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 99E9BA2C70124880067075DE /* WidgetKit.framework */; };
+		663BA56821C69C3862C05527 /* IOBluetooth.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D138C0236B4804F2D58BF9D6 /* IOBluetooth.framework */; };
+		820F1B161519BCB3C4427C15 /* DeviceStateStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B8C265BED98413EBB7E841B /* DeviceStateStore.swift */; };
+		8E39E2FA4238F73A6962B64F /* P30iControlWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23379226349A4221A088F742 /* P30iControlWidget.swift */; };
+		A12C19028C4AA8817F7AF4E5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A99587CD648087C1AB1BAD57 /* ContentView.swift */; };
+		CAF5608B293289BB3B3877CD /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9AA0D534B4B522656BEE30F9 /* SwiftUI.framework */; };
+		DB526BAD1F50F5F775B48766 /* P30iControlApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC1ADCB947BD01F82D2DFF1E /* P30iControlApp.swift */; };
+		F70D7D05E2D58AA821FD2A5C /* P30iControlWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 3545A6D93A85E451096C1DFB /* P30iControlWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B227D7F1654066ACEC1FC854 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 072285FAD66A81CD90316914 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 49D174701E803E077E690EB0;
+			remoteInfo = P30iControlWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		361417ADF91DC22128B01043 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F70D7D05E2D58AA821FD2A5C /* P30iControlWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		23379226349A4221A088F742 /* P30iControlWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = P30iControlWidget.swift; sourceTree = "<group>"; };
+		322B17E975A42FC765E7C069 /* BluetoothManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothManager.swift; sourceTree = "<group>"; };
+		3545A6D93A85E451096C1DFB /* P30iControlWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = P30iControlWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B8C265BED98413EBB7E841B /* DeviceStateStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceStateStore.swift; sourceTree = "<group>"; };
+		4537F29C16DC9F5C5FF1AF0C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		9568249C53AF1705D55F9AA2 /* P30iControl.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = P30iControl.entitlements; sourceTree = "<group>"; };
+		99E9BA2C70124880067075DE /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		9AA0D534B4B522656BEE30F9 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		9C3FB62FFD5BF1B8CC7D1CFC /* P30iControlWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = P30iControlWidget.entitlements; sourceTree = "<group>"; };
+		A99587CD648087C1AB1BAD57 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B59E6697F268DE38A607A118 /* P30iControl.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = P30iControl.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC1ADCB947BD01F82D2DFF1E /* P30iControlApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = P30iControlApp.swift; sourceTree = "<group>"; };
+		D138C0236B4804F2D58BF9D6 /* IOBluetooth.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOBluetooth.framework; path = System/Library/Frameworks/IOBluetooth.framework; sourceTree = SDKROOT; };
+		FB0DF28870F785F3C6B7D382 /* P30iShared */ = {isa = PBXFileReference; lastKnownFileType = folder; name = P30iShared; path = Packages/P30iShared; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3563794E92F822E211BA1FE8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				03CF7C5E9CFC69CD7D8A6F82 /* P30iShared in Frameworks */,
+				663BA56821C69C3862C05527 /* IOBluetooth.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3B29D2495391E17F0C21A709 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				34123B9B1EB1B1201D0BD576 /* P30iShared in Frameworks */,
+				5CB15AFB541FF9A9F1F308E4 /* WidgetKit.framework in Frameworks */,
+				CAF5608B293289BB3B3877CD /* SwiftUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		23FEDD189AE4ED51DD33FBF2 = {
+			isa = PBXGroup;
+			children = (
+				A0622FA21F684B0A7DBDE0F7 /* P30iControl */,
+				4F79CE382FAFD4511476DE8B /* P30iControlWidget */,
+				66D5B58DE9F0F2D9571A4137 /* Packages */,
+				31C5EA105A6C46A0DFEF980C /* Frameworks */,
+				F73D17813209BDA4D54BB2D1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		31C5EA105A6C46A0DFEF980C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D138C0236B4804F2D58BF9D6 /* IOBluetooth.framework */,
+				9AA0D534B4B522656BEE30F9 /* SwiftUI.framework */,
+				99E9BA2C70124880067075DE /* WidgetKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		4F79CE382FAFD4511476DE8B /* P30iControlWidget */ = {
+			isa = PBXGroup;
+			children = (
+				4537F29C16DC9F5C5FF1AF0C /* Info.plist */,
+				9C3FB62FFD5BF1B8CC7D1CFC /* P30iControlWidget.entitlements */,
+				23379226349A4221A088F742 /* P30iControlWidget.swift */,
+			);
+			name = P30iControlWidget;
+			path = Sources/P30iControlWidget;
+			sourceTree = "<group>";
+		};
+		66D5B58DE9F0F2D9571A4137 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				FB0DF28870F785F3C6B7D382 /* P30iShared */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		A0622FA21F684B0A7DBDE0F7 /* P30iControl */ = {
+			isa = PBXGroup;
+			children = (
+				322B17E975A42FC765E7C069 /* BluetoothManager.swift */,
+				A99587CD648087C1AB1BAD57 /* ContentView.swift */,
+				3B8C265BED98413EBB7E841B /* DeviceStateStore.swift */,
+				9568249C53AF1705D55F9AA2 /* P30iControl.entitlements */,
+				CC1ADCB947BD01F82D2DFF1E /* P30iControlApp.swift */,
+			);
+			name = P30iControl;
+			path = Sources/P30iControl;
+			sourceTree = "<group>";
+		};
+		F73D17813209BDA4D54BB2D1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B59E6697F268DE38A607A118 /* P30iControl.app */,
+				3545A6D93A85E451096C1DFB /* P30iControlWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		31F0EDFF28F99CF01D26FE20 /* P30iControl */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9A3C7E1988B69F61EFA0E65E /* Build configuration list for PBXNativeTarget "P30iControl" */;
+			buildPhases = (
+				9D263C1ACCB2118D1C43B197 /* Sources */,
+				3563794E92F822E211BA1FE8 /* Frameworks */,
+				361417ADF91DC22128B01043 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A66343F355C3571A3A16BE43 /* PBXTargetDependency */,
+			);
+			name = P30iControl;
+			packageProductDependencies = (
+				227FEAE59218AD2FCA011057 /* P30iShared */,
+			);
+			productName = P30iControl;
+			productReference = B59E6697F268DE38A607A118 /* P30iControl.app */;
+			productType = "com.apple.product-type.application";
+		};
+		49D174701E803E077E690EB0 /* P30iControlWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 51A77786775F1B5489F139DC /* Build configuration list for PBXNativeTarget "P30iControlWidgetExtension" */;
+			buildPhases = (
+				2C8DAFDF8FF166817606DCEF /* Sources */,
+				3B29D2495391E17F0C21A709 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = P30iControlWidgetExtension;
+			packageProductDependencies = (
+				5FBF0ECD659A4FA56A27362F /* P30iShared */,
+			);
+			productName = P30iControlWidgetExtension;
+			productReference = 3545A6D93A85E451096C1DFB /* P30iControlWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		072285FAD66A81CD90316914 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					31F0EDFF28F99CF01D26FE20 = {
+						ProvisioningStyle = Automatic;
+					};
+					49D174701E803E077E690EB0 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 106068019FD8B10537247AE2 /* Build configuration list for PBXProject "P30iControl" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 23FEDD189AE4ED51DD33FBF2;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				5DFCFA6AE2BC63A6C143B077 /* XCLocalSwiftPackageReference "Packages/P30iShared" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F73D17813209BDA4D54BB2D1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				31F0EDFF28F99CF01D26FE20 /* P30iControl */,
+				49D174701E803E077E690EB0 /* P30iControlWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2C8DAFDF8FF166817606DCEF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8E39E2FA4238F73A6962B64F /* P30iControlWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9D263C1ACCB2118D1C43B197 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				21C01E8E7CC93D0B0645B1C2 /* BluetoothManager.swift in Sources */,
+				A12C19028C4AA8817F7AF4E5 /* ContentView.swift in Sources */,
+				820F1B161519BCB3C4427C15 /* DeviceStateStore.swift in Sources */,
+				DB526BAD1F50F5F775B48766 /* P30iControlApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A66343F355C3571A3A16BE43 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 49D174701E803E077E690EB0 /* P30iControlWidgetExtension */;
+			targetProxy = B227D7F1654066ACEC1FC854 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		067BF091FCC59B74DDB94FFA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Sources/P30iControl/P30iControl.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "P30iControl necesita Bluetooth para conectarse a tus audífonos Soundcore P30i.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aleco.p30icontrol;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		0CC6CAA8F909803085DCBE51 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1B5AD29527084C9F34BA7798 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		629EFD57ABC081A2AC899A89 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Sources/P30iControlWidget/P30iControlWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = Sources/P30iControlWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aleco.p30icontrol.widget;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		8EF63C1D1C3D5CAC8644C651 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Sources/P30iControl/P30iControl.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "P30iControl necesita Bluetooth para conectarse a tus audífonos Soundcore P30i.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aleco.p30icontrol;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FAB8B49A3BA89EF5305EB4D0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Sources/P30iControlWidget/P30iControlWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = Sources/P30iControlWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aleco.p30icontrol.widget;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		106068019FD8B10537247AE2 /* Build configuration list for PBXProject "P30iControl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0CC6CAA8F909803085DCBE51 /* Debug */,
+				1B5AD29527084C9F34BA7798 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		51A77786775F1B5489F139DC /* Build configuration list for PBXNativeTarget "P30iControlWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAB8B49A3BA89EF5305EB4D0 /* Debug */,
+				629EFD57ABC081A2AC899A89 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9A3C7E1988B69F61EFA0E65E /* Build configuration list for PBXNativeTarget "P30iControl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8EF63C1D1C3D5CAC8644C651 /* Debug */,
+				067BF091FCC59B74DDB94FFA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		5DFCFA6AE2BC63A6C143B077 /* XCLocalSwiftPackageReference "Packages/P30iShared" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/P30iShared;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		227FEAE59218AD2FCA011057 /* P30iShared */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = P30iShared;
+		};
+		5FBF0ECD659A4FA56A27362F /* P30iShared */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = P30iShared;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 072285FAD66A81CD90316914 /* Project object */;
+}
