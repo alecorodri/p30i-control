@@ -52,12 +52,12 @@ struct P30iControlWidgetView: View {
 
             if entry.state.isConnected {
                 Label(
-                    "\(entry.state.leftBattery)% / \(entry.state.rightBattery)%",
+                    "\(entry.state.leftBattery)/10 · \(entry.state.rightBattery)/10",
                     systemImage: "battery.75"
                 )
                 .font(.caption)
 
-                Text(entry.state.ancMode.displayName)
+                Text(entry.state.soundModes.summary)
                     .font(.caption)
                     .foregroundStyle(.secondary)
             } else {
