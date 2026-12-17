@@ -3,6 +3,9 @@ options:
   bundleIdPrefix: com.aleco.p30icontrol
   deploymentTarget:
     macOS: "14.0"
+settings:
+  base:
+    DEVELOPMENT_TEAM: HBD65WR3QH
 packages:
   P30iShared:
     path: Packages/P30iShared
@@ -33,7 +36,7 @@ targets:
       path: Sources/P30iControl/P30iControl.entitlements
       properties:
         com.apple.security.application-groups:
-          - group.com.aleco.p30icontrol
+          - HBD65WR3QH.group.com.aleco.p30icontrol
 
   P30iControlWidgetExtension:
     type: app-extension
@@ -65,7 +68,7 @@ targets:
       path: Sources/P30iControlWidget/P30iControlWidget.entitlements
       properties:
         com.apple.security.application-groups:
-          - group.com.aleco.p30icontrol
+          - HBD65WR3QH.group.com.aleco.p30icontrol
 
 schemes:
   P30iControl:
