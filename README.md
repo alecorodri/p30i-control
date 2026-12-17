@@ -1,4 +1,4 @@
-# P30i Control
+# Soundcore Mac Control
 
 App de barra de menú para macOS que controla unos audífonos **Soundcore P30i**
 (Anker): cambiar el modo de cancelación de ruido y ver el nivel de batería, sin
@@ -26,14 +26,14 @@ mano**: los cambios se pierden al regenerar.
 ./scripts/build-dmg.sh
 ```
 
-Genera `build/P30iControl.dmg`. Ábrelo y arrastra la app a Applications, como
+Genera `build/soundcore_mac_control.dmg`. Ábrelo y arrastra la app a Applications, como
 cualquier otra app de macOS.
 
 ### Opción 2 — Desarrollo en Xcode
 
 ```bash
 xcodegen generate
-open P30iControl.xcodeproj
+open soundcore_mac_control.xcodeproj
 ```
 
 Luego dale a Run (⌘R). La app no aparece en el Dock — busca su ícono en la barra
@@ -43,7 +43,7 @@ de menú, arriba a la derecha.
 
 ```bash
 xcodegen generate
-xcodebuild -project P30iControl.xcodeproj -scheme P30iControl \
+xcodebuild -project soundcore_mac_control.xcodeproj -scheme soundcore_mac_control \
     -configuration Release -destination 'platform=macOS' build
 ```
 

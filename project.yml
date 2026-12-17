@@ -1,4 +1,4 @@
-name: P30iControl
+name: soundcore_mac_control
 options:
   bundleIdPrefix: com.aleco.p30icontrol
   deploymentTarget:
@@ -10,7 +10,7 @@ packages:
   P30iShared:
     path: Packages/P30iShared
 targets:
-  P30iControl:
+  soundcore_mac_control:
     type: application
     platform: macOS
     sources:
@@ -18,7 +18,7 @@ targets:
     dependencies:
       - package: P30iShared
       - sdk: IOBluetooth.framework
-      - target: P30iControlWidgetExtension
+      - target: SoundcoreMacControlWidgetExtension
         embed: true
     settings:
       base:
@@ -27,7 +27,9 @@ targets:
         CURRENT_PROJECT_VERSION: "1"
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_LSUIElement: YES
-        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: "P30iControl necesita Bluetooth para conectarse a tus audífonos Soundcore P30i."
+        INFOPLIST_KEY_CFBundleDisplayName: Soundcore Mac Control
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: "Soundcore Mac Control necesita Bluetooth para conectarse a tus audífonos Soundcore P30i."
         CODE_SIGN_STYLE: Automatic
         ENABLE_APP_SANDBOX: NO
         ENABLE_HARDENED_RUNTIME: YES
@@ -38,7 +40,7 @@ targets:
         com.apple.security.application-groups:
           - HBD65WR3QH.group.com.aleco.p30icontrol
 
-  P30iControlWidgetExtension:
+  SoundcoreMacControlWidgetExtension:
     type: app-extension
     platform: macOS
     sources:
@@ -59,7 +61,7 @@ targets:
     info:
       path: Sources/P30iControlWidget/Info.plist
       properties:
-        CFBundleDisplayName: P30i Widget
+        CFBundleDisplayName: Soundcore Mac Control
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         NSExtension:
@@ -71,10 +73,10 @@ targets:
           - HBD65WR3QH.group.com.aleco.p30icontrol
 
 schemes:
-  P30iControl:
+  soundcore_mac_control:
     build:
       targets:
-        P30iControl: all
+        soundcore_mac_control: all
     run:
       config: Debug
     archive:

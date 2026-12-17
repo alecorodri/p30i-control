@@ -1,11 +1,11 @@
 #!/bin/bash
-# Builds P30iControl.app in Release and packages it into an installable .dmg.
+# Builds soundcore_mac_control.app in Release and packages it into an installable .dmg.
 set -euo pipefail
 
 cd "$(dirname "$0")/.."
 
 BUILD_DIR="build"
-APP_NAME="P30iControl"
+APP_NAME="soundcore_mac_control"
 DMG_PATH="$BUILD_DIR/$APP_NAME.dmg"
 STAGING_DIR="$BUILD_DIR/dmg-staging"
 
