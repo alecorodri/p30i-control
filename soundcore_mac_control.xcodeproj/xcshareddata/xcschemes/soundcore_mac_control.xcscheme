@@ -15,10 +15,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "31F0EDFF28F99CF01D26FE20"
-               BuildableName = "P30iControl.app"
-               BlueprintName = "P30iControl"
-               ReferencedContainer = "container:P30iControl.xcodeproj">
+               BlueprintIdentifier = "BFC519BC4699C2C61BD7B2AD"
+               BuildableName = "soundcore_mac_control.app"
+               BlueprintName = "soundcore_mac_control"
+               ReferencedContainer = "container:soundcore_mac_control.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -32,10 +32,10 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "31F0EDFF28F99CF01D26FE20"
-            BuildableName = "P30iControl.app"
-            BlueprintName = "P30iControl"
-            ReferencedContainer = "container:P30iControl.xcodeproj">
+            BlueprintIdentifier = "BFC519BC4699C2C61BD7B2AD"
+            BuildableName = "soundcore_mac_control.app"
+            BlueprintName = "soundcore_mac_control"
+            ReferencedContainer = "container:soundcore_mac_control.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
       <Testables>
@@ -55,10 +55,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "31F0EDFF28F99CF01D26FE20"
-            BuildableName = "P30iControl.app"
-            BlueprintName = "P30iControl"
-            ReferencedContainer = "container:P30iControl.xcodeproj">
+            BlueprintIdentifier = "BFC519BC4699C2C61BD7B2AD"
+            BuildableName = "soundcore_mac_control.app"
+            BlueprintName = "soundcore_mac_control"
+            ReferencedContainer = "container:soundcore_mac_control.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
       <CommandLineArguments>
@@ -74,10 +74,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "31F0EDFF28F99CF01D26FE20"
-            BuildableName = "P30iControl.app"
-            BlueprintName = "P30iControl"
-            ReferencedContainer = "container:P30iControl.xcodeproj">
+            BlueprintIdentifier = "BFC519BC4699C2C61BD7B2AD"
+            BuildableName = "soundcore_mac_control.app"
+            BlueprintName = "soundcore_mac_control"
+            ReferencedContainer = "container:soundcore_mac_control.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>
