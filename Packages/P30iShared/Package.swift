@@ -8,6 +8,7 @@ let package = Package(
         .library(name: "P30iShared", targets: ["P30iShared"])
     ],
     targets: [
-        .target(name: "P30iShared")
+        .target(name: "P30iShared"),
+        .testTarget(name: "P30iSharedTests", dependencies: ["P30iShared"]),
     ]
 )

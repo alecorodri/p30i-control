@@ -4,7 +4,10 @@ import WidgetKit
 public final class SharedStore: @unchecked Sendable {
     public static let shared = SharedStore()
 
-    private let appGroupID = "group.com.aleco.p30icontrol"
+    /// On macOS, App Group identifiers for *non-sandboxed* apps must carry the
+    /// team ID prefix. Both targets in this project are non-sandboxed, so the
+    /// entitlements use this same prefixed form.
+    private let appGroupID = "HBD65WR3QH.group.com.aleco.p30icontrol"
     private let key = "deviceState"
 
     private var defaults: UserDefaults? {

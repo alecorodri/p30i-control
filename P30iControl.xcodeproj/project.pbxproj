@@ -199,9 +199,11 @@
 				LastUpgradeCheck = 1430;
 				TargetAttributes = {
 					31F0EDFF28F99CF01D26FE20 = {
+						DevelopmentTeam = HBD65WR3QH;
 						ProvisioningStyle = Automatic;
 					};
 					49D174701E803E077E690EB0 = {
+						DevelopmentTeam = HBD65WR3QH;
 						ProvisioningStyle = Automatic;
 					};
 				};
@@ -319,6 +321,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = HBD65WR3QH;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
@@ -382,6 +385,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = HBD65WR3QH;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
