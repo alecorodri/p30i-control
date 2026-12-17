@@ -16,7 +16,7 @@ struct P30iControlWidget: Widget {
         StaticConfiguration(kind: kind, provider: DeviceStateProvider()) { entry in
             P30iControlWidgetView(entry: entry)
         }
-        .configurationDisplayName("P30i")
+        .configurationDisplayName("Soundcore Mac Control")
         .description("Batería y modo de cancelación de ruido.")
         .supportedFamilies([.systemSmall])
     }
