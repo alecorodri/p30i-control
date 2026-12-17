@@ -1,3 +1,12 @@
+---
+title: Diseño original del P30i
+owner: TBD
+sources:
+  - project.yml
+verified: 45c4887
+status: stale
+---
+
 # P30i Control — Design
 
 **Fecha:** 2026-07-25

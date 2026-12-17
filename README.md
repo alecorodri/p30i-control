@@ -4,10 +4,11 @@ App de barra de menú para macOS que controla unos audífonos **Soundcore P30i**
 (Anker): cambiar el modo de cancelación de ruido y ver el nivel de batería, sin
 depender de la app oficial de Soundcore (que solo existe para móviles).
 
-Incluye un widget de Notification Center con la batería y el modo actual.
+Incluye un widget de Notification Center con la batería y el modo actual. Es un proyecto independiente, no afiliado a Anker ni a Soundcore.
 
-El diseño completo está en
-[docs/superpowers/specs/2026-07-25-p30i-control-design.md](docs/superpowers/specs/2026-07-25-p30i-control-design.md).
+**Compatibilidad:** solo P30i (A3959) por ahora. El protocolo tiene tests automatizados; la conexión y los controles completos siguen pendientes de validación física.
+
+Consultá la [arquitectura y guía de contribución](docs/README.md) y el [plan para otros audífonos y bocinas](docs/compatibilidad.md).
 
 ## Requisitos
 
@@ -82,3 +83,7 @@ El protocolo binario de Soundcore fue reverseado originalmente por el proyecto
 [OpenSCQ30](https://github.com/Oppzippy/OpenSCQ30). Este proyecto reimplementa
 el protocolo en Swift usando ese trabajo como documentación de referencia —
 OpenSCQ30 no tiene backend de conexión para macOS.
+
+## Licencia
+
+El código propio se distribuye bajo la [licencia MIT](LICENSE).
